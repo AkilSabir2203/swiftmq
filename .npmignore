@@ -1,0 +1,9 @@
+.gitignore
+.env
+.env.example
+examples/
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+node_modules/

@@ -1,0 +1,39 @@
+{
+  "name": "swiftmq",
+  "version": "1.0.0",
+  "description": "A production-grade Redis Streams message broker for Node.js.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --check src/index.js && node --check src/redis.js && node --check src/queue.js && node --check src/mq.js",
+    "test:example": "node examples/basic.js"
+  },
+  "keywords": [
+    "redis",
+    "streams",
+    "message-broker",
+    "queue",
+    "mq"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/swiftmq.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/swiftmq/issues"
+  },
+  "homepage": "https://github.com/yourusername/swiftmq",
+  "files": [
+    "src/"
+  ],
+  "dependencies": {
+    "@upstash/redis": "^1.37.0",
+    "dotenv": "^17.4.2",
+    "ioredis": "^5.5.0"
+  }
+}
